@@ -7,7 +7,7 @@ Small open economy version of a model with Calvo-type staggered price-setting:
 #### Environment
 * Continuum of identical small-open economies (SOEs)
 * **Different economies are subject to imperfectly correlated productivity shocks** 
-* * [RESEARCH IDEA:](Main.md#Ideas) one easy way of implementing our NDC-HANK is by imposing imperfectly correlated external demand and supply shocks)
+* * [RESEARCH IDEA:](https://github.com/celsonozema-prog/HANK/wiki/Main#Ideas) one easy way of implementing our NDC-HANK is by imposing imperfectly correlated external demand and supply shocks)
  
 
 
