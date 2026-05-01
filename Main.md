@@ -12,7 +12,7 @@ Main strands of the literature that I want to consider:
 
 - Micro evidences of distributional effects of trade;
 
-#Ideas
+# Ideas
 - 
 
 
