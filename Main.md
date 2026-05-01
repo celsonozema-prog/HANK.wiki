@@ -13,6 +13,6 @@ Main strands of the literature that I want to consider:
 - Micro evidences of distributional effects of trade;
 
 # Ideas
-- 
+- Simplest extension to Guo, Ottonello, Perez 2023 is to consider that import supply and export demand are imperfectly correlated, just lke productivity shocks in [Galí, Monaccelli 2005](https://github.com/celsonozema-prog/HANK/wiki/Canonical-Open‐Economy-New-Keynesian-Models) 
 
 
