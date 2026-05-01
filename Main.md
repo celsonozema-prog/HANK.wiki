@@ -14,8 +14,8 @@ Main strands of the literature that I want to consider:
 
 # Ideas
 ## [Galí, Monaccelli 2005](https://github.com/celsonozema-prog/HANK/wiki/Canonical-Open‐Economy-New-Keynesian-Models) 
-- Simplest extension to Guo, Ottonello, Perez 2023 is to consider that import supply and export demand are imperfectly correlated, just like productivity shocks in GM2025
-- Using the same formulation for home bias in the consumption composite index to shift import supply and export demand so they are not identical. Notice how the home bias $(1−\alpha)$ enters the composite consumption index. I could use a similar artefact to artifically impose that imports supply and exports demand where different. This way, we would have import-heavy tradables (MT) and export-heavy tradables (XT) and external demand/supply curves would have conveniente multiplying factors. 
-- A more accurate approach, but probably more complicated, would be to impose diffrences in productivity for each sector, with exports more productive than imports. That way, with CES, greater imports would come naturally.
+- Simplest extension to Guo, Ottonello, Perez 2023 is to consider that **import supply and export demand are imperfectly correlated**, just like productivity shocks in GM2025
+- **Using the same formulation for home bias in the consumption composite index to shift import supply and export demand so they are not identical:** Notice how the home bias $(1−\alpha)$ enters the composite consumption index. I could use a similar artefact to artifically impose that imports supply and exports demand where different. This way, we would have import-heavy tradables (MT) and export-heavy tradables (XT) and external demand/supply curves would have conveniente multiplying factors. 
+- A more accurate approach, but probably more complicated, would be to impose differences in productivity for each sector, with exports more productive than imports. That way, with CES, greater imports would come naturally.
 
 
