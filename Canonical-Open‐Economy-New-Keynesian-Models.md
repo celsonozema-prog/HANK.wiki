@@ -6,6 +6,7 @@ Small open economy version of a model with Calvo-type staggered price-setting:
 ### Model
 #### Environment
 * Continuum of identical small-open economies (SOEs)
-* **Different economies are subject to imperfectly correlated productivity shocks** ()
+* **Different economies are subject to imperfectly correlated productivity shocks**[See the Summary](Main.md#summary)
+ 
 
 
