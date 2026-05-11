@@ -1,4 +1,4 @@
-# Distributional Effects of Trade Shocks in a Small Open Economy: A HANK Approach
+# Distributional Effects Wage Dispersion in a Small Open Economy: A HANK Approach
 
 > **Research Proposal Summary**
 
