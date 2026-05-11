@@ -1,4 +1,4 @@
-# Distributional Effects Wage Dispersion in a Small Open Economy: A HANK Approach
+# Distributional Effects of Wage Dispersion in a Small Open Economy: A HANK Approach
 
 > **Research Proposal Summary**
 
