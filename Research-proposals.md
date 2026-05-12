@@ -91,15 +91,7 @@
 <li>How does incomplete insurance amplify or dampen distributional consequences relative to a complete-markets benchmark?</li>
 </ol>
 <hr>
-<h3>Open Questions — Proposal 1 - Claude suggestions</h3>
-<ol>
-<li><strong>RBC label:</strong> Is "RBC-MXN" accurate given search frictions and incomplete markets? Would "real heterogeneous-agent SOE model" be better positioned in the literature?</li>
-<li><strong>Block recursivity with savings:</strong> Does the endogenous evolution of the wealth distribution break block recursivity, or does tightness depending only on sectoral prices preserve it?</li>
-<li><strong>Sorting robustness:</strong> Could impatient workers take high-wage/low-probability jobs as a lottery given their low outside option? Are there multiple equilibria in the sorting pattern?</li>
-<li><strong>Exogenous layoffs:</strong> Does this miss an amplification channel — import-competing firms endogenously laying off more workers during adverse ToT shocks?</li>
-<li><strong>Balassa-Samuelson spillover:</strong> A ToT boom may appreciate the RER and raise non-tradable wages. If hand-to-mouth workers are over-represented in non-tradables, does this partially offset their exclusion from the export boom?</li>
-<li><strong>Calibration targets:</strong> What empirical moments best identify the sorting mechanism? Is there direct evidence in Brazilian microdata (RAIS, PME) that low-wealth workers are over-represented in import-competing sectors?</li>
-</ol>
+
 <hr>
 <h2>Proposal 2: Open-Economy HANK with Sectoral Wage Differentiation</h2>
 <p><strong>Character:</strong> More ambitious; likely closer to a theoretical/toy model. Builds on two existing open-economy HANK frameworks, introducing the sectoral wage redistribution channel into a New Keynesian environment. Suitable for speaking to monetary policy questions.</p>
@@ -185,15 +177,7 @@ UIP | Standard | Deviations via portfolio cost | UIP holds — external financia
 <li><strong>ToT vs. RER shocks:</strong> How differently do pure commodity price movements (ToT) and non-tradable price movements (RER) redistribute income across the three sectors?</li>
 </ol>
 <hr>
-<h3>Open Questions — Proposal 2</h3>
-<ol>
-<li><strong>Minimum viable model:</strong> Given the ambition of combining three sectors, directed search, NK nominal rigidities, DCP, and heterogeneous agents — what is the minimum version that still speaks credibly to the research questions? Which ingredients can be dropped?</li>
-<li><strong>Wage posting in a NK environment:</strong> Directed search delivers real wages endogenously. How does this interact with Calvo/Rotemberg nominal price rigidities in each sector? Does the combination create pricing equilibrium tensions?</li>
-<li><strong>Endogenous vs. exogenous mobility moments:</strong> If we endogenize inter-sectoral mobility via directed search, what new empirical moments does this identify that exogenous transition probabilities cannot? What do we gain over Guo et al.'s simpler approach?</li>
-<li><strong>DCP and commodity prices:</strong> Under DCP, ToT are stable because both export and import prices are dollar-denominated. But commodity prices (iron ore, soybeans) move in world dollar markets independently of the exchange rate. How does the model distinguish a real commodity price shock (ToT movement) from a nominal exchange rate movement under DCP?</li>
-<li><strong>Comparison to Proposal 1:</strong> Both proposals share the same core mechanism. What does the NK layer in Proposal 2 add quantitatively — or does it mainly open a different set of policy questions?</li>
-</ol>
-<hr>
+
 <h2>References</h2>
 <ul>
 <li>Aguiar, M. &amp; Gopinath, G. (2007). Emerging market business cycles: The cycle is the trend. <em>Journal of Political Economy</em>, 115(1), 69–102.</li>
@@ -324,7 +308,7 @@ A ToT boom therefore **widens the wage gap** between sectors, enriching patient 
 
 ## Proposal 2: Open-Economy HANK with Sectoral Wage Differentiation
 
-**Character:** More ambitious; likely closer to a theoretical/toy model. Builds on two existing open-economy HANK frameworks, introducing the sectoral wage redistribution channel into a New Keynesian environment. Suitable for speaking to monetary policy questions.
+**Character:** More ambitious; Builds on two existing open-economy HANK frameworks, introducing the sectoral wage redistribution channel into a New Keynesian environment. Suitable for speaking to monetary policy questions.
 
 ---
 
