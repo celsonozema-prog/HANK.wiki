@@ -94,7 +94,7 @@
 
 <hr>
 <h2>Proposal 2: Open-Economy HANK with Sectoral Wage Differentiation</h2>
-<p><strong>Character:</strong> More ambitious; likely closer to a theoretical/toy model. Builds on two existing open-economy HANK frameworks, introducing the sectoral wage redistribution channel into a New Keynesian environment. Suitable for speaking to monetary policy questions.</p>
+<p><strong>Character:</strong> More ambitious;  Builds on two existing open-economy HANK frameworks, introducing the sectoral wage redistribution channel into a New Keynesian environment. Suitable for speaking to monetary policy questions.</p>
 <hr>
 <h3>Baselines and Departures</h3>
 <p>Two existing open-economy HANK models serve as starting points:</p>
