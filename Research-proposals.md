@@ -414,6 +414,7 @@ With the financial channel shut down, all redistribution flows through sectoral 
 - Gopinath, G., Boz, E., Casas, C., Díez, F. J., Gourinchas, P.-O. & Plagborg-Møller, M. (2020). Dominant currency paradigm. *American Economic Review*, 110(3), 677–719.
 - Guo, X., Ottonello, P. & Perez, D. J. (2023). Monetary policy and redistribution in open economies. *Journal of Political Economy Macroeconomics*, 1(1), 191–241.
 - Kaplan, G., Moll, B. & Violante, G. L. (2018). Monetary policy according to HANK. *American Economic Review*, 108(3), 697–743.
+- Herkenhoff, K., Phillips, Cohen-Cole (2024), How Credit Constraints Impact Job Finding Rates, Sorting, and Aggregate Output, The Review of Economic Studies, Volume 91, Issue 5, Pages 2832–2877
 - Mello, M. & Martinez, I. (2023). Trade shocks and higher-order earnings risk in local labor markets. *Working Paper*.
 - Menzio, G. & Shi, S. (2010). Block recursive equilibria for stochastic models of search on the job. *Journal of Economic Theory*, 145(4), 1453–1494.
 - Menzio, G. & Shi, S. (2011). Efficient search on the job and the business cycle. *Journal of Political Economy*, 119(3), 468–510.
