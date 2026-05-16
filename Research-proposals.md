@@ -77,7 +77,7 @@
 <p><strong>Asset heterogeneity interacts with directed search to sort workers across sectors by wealth:</strong></p>
 <ul>
 <li><strong>Impatient workers</strong> cannot afford long unemployment spells. Their lower reservation value pushes them toward high job-finding probability / lower-wage sectors. FIND EVIDENCE (starting from Household Debt Composition and Labor
-Market Outcomes - Gorin et al)</li>
+Market Outcomes - Gorin et al ALSO Herkenhof et al 2024)</li>
 <li><strong>Patient workers</strong> can wait. Savings buffer lets them direct search toward higher-wage / lower-probability submarkets — the export sector during commodity booms.</li>
 </ul>
 <p>A ToT boom therefore <strong>widens the wage gap</strong> between sectors, enriching patient workers disproportionately — even though all workers face the same layoff probability. The commodity cycle distributes income through the labor market, not financial portfolios.</p>
