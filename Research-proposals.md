@@ -35,6 +35,10 @@
 <h2>Motivation</h2>
 <p>External shocks have unequal effects across workers. When global commodity prices rise, firms in export-oriented sectors expand employment and bid up wages; workers in import-competing industries face the reverse — lower demand for their output, wage pressure, and job losses; non-tradable workers are affected only indirectly. The income distribution therefore shifts endogenously with the terms of trade, in ways that depend on which sector a worker is employed in.</p>
 <p>This sectoral dimension of trade-driven inequality is well-documented at the micro level (see Mello &amp; Martinez, 2023), yet standard representative-agent SOE models are entirely silent on it — they capture aggregate dynamics but have nothing to say about how gains and losses are distributed across households. The two proposals below build frameworks that place the <strong>sectoral labor-income channel</strong> at the center.</p>
+
+Heterogeneous effects of aggregate shocks for households working in different sectors, which have been studied in the macrolabor and international
+trade literature (e.g., Goldberg and Pavcnik 2007; Autor, Dorn, and Hanson 2013; Hausman, Rhode, and Wieland 2019)
+
 <hr>
 <h2>Proposal 1: Heterogeneous-Agent Real SOE Model with Directed Search</h2>
 <p><strong>Character:</strong> Self-contained, tractable, more feasible calibration/estimation. No nominal rigidities. Primary focus on the real distributional consequences of commodity cycles.</p>
